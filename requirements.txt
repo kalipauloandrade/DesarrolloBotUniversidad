@@ -1,0 +1,15 @@
+# FastAPI con Pydantic v1
+fastapi==0.99.1
+starlette==0.27.0
+pydantic==1.10.14
+
+uvicorn[standard]>=0.29
+python-dotenv>=1.0
+
+# LangChain stack (coherente con 0.1.x)
+langchain==0.1.20
+langchain-core==0.1.53
+langchain-community==0.0.38
+
+# Conector para modelos locales vía Ollama
+langchain-ollama>=0.1.0,<0.2
